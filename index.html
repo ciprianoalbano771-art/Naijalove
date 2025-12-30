@@ -1,0 +1,187 @@
+<!DOCTYPE html><!--<!- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '849290224588744');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=849290224588744&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NaijaLove</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:linear-gradient(135deg,#ec4899,#f43f5e,#ef4444);min-height:100vh}
+header{background:rgba(255,255,255,0.1);padding:1rem;position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:0.5rem;color:#fff;font-size:1.5rem;font-weight:bold}
+.header-right{display:flex;align-items:center;gap:1rem}
+.likes{color:rgba(255,255,255,0.8)}
+.hero{text-align:center;padding:2rem;color:#fff}
+.hero h2{font-size:2.5rem;margin-bottom:0.5rem}
+.hero p{opacity:0.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;padding:0 1rem 3rem;max-width:1200px;margin:0 auto}
+.card{background:#fff;border-radius:1.5rem;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,0.2)}
+.photo{height:250px;background:linear-gradient(135deg,#fecdd3,#fbcfe8);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.7),transparent);pointer-events:none}
+.online-badge{position:absolute;top:0.75rem;right:0.75rem;background:#22c55e;color:#fff;padding:0.35rem 0.75rem;border-radius:2rem;font-size:0.75rem;display:flex;align-items:center;gap:0.25rem}
+.online-dot{width:8px;height:8px;background:#fff;border-radius:50%;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+.profile-info{position:absolute;bottom:0.75rem;left:0.75rem;color:#fff}
+.profile-info h3{font-size:1.25rem;font-weight:bold;text-shadow:0 2px 4px rgba(0,0,0,0.3)}
+.profile-info p{font-size:0.9rem;opacity:0.9}
+.like-btn{position:absolute;bottom:0.75rem;right:0.75rem;width:3rem;height:3rem;border-radius:50%;border:none;cursor:pointer;font-size:1.25rem;transition:all 0.3s;display:flex;align-items:center;justify-content:center}
+.like-btn.liked{background:#f43f5e;color:#fff}
+.like-btn.not-liked{background:#fff;color:#f43f5e}
+.card-body{padding:1.25rem}
+.bio{color:#666;font-size:0.95rem;margin-bottom:1rem;line-height:1.5}
+.interests{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1rem}
+.interest{background:#fce7f3;color:#db2777;padding:0.35rem 0.75rem;border-radius:2rem;font-size:0.8rem}
+.buttons{display:flex;gap:0.75rem}
+.btn{flex:1;padding:0.85rem;border-radius:2rem;border:none;cursor:pointer;font-weight:600;font-size:0.95rem;transition:all 0.3s}
+.btn-view{background:#fce7f3;color:#db2777}
+.btn-view:hover{background:#fbcfe8}
+.btn-chat{background:#22c55e;color:#fff}
+.btn-chat:hover{background:#16a34a}
+footer{background:rgba(0,0,0,0.3);padding:3rem 1rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;max-width:1200px;margin:0 auto}
+.footer-col h4{color:#fff;margin-bottom:1rem;font-size:1.1rem}
+.footer-col p,.footer-col li{color:rgba(255,255,255,0.7);font-size:0.9rem;margin-bottom:0.5rem;list-style:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.2);margin-top:2rem;padding-top:1.5rem;text-align:center;color:rgba(255,255,255,0.6);font-size:0.9rem}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:100;align-items:center;justify-content:center;padding:1rem}
+.modal.show{display:flex}
+.modal-content{background:#fff;border-radius:1.5rem;width:100%;max-width:900px;display:flex;overflow:hidden;max-height:90vh}
+.modal-left{width:50%;background:#f3f4f6}
+.modal-left iframe{width:100%;height:100%;min-height:550px;border:none}
+.modal-right{width:50%;display:flex;flex-direction:column}
+.modal-header{height:200px;position:relative;background-size:cover;background-position:center}
+.modal-header-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.7),rgba(0,0,0,0.3))}
+.modal-title{position:absolute;top:1rem;left:1rem;color:#fff;font-weight:600;font-size:1.1rem}
+.modal-close{position:absolute;top:1rem;right:1rem;width:2.5rem;height:2.5rem;background:rgba(255,255,255,0.2);border:none;border-radius:50%;color:#fff;cursor:pointer;font-size:1.25rem}
+.modal-close:hover{background:rgba(255,255,255,0.3)}
+.modal-profile{position:absolute;bottom:1rem;left:1rem;color:#fff}
+.modal-profile h3{font-size:1.5rem;font-weight:bold}
+.modal-profile p{font-size:0.95rem;opacity:0.9}
+.modal-body{padding:1.5rem;text-align:center;overflow-y:auto}
+.modal-body h3{font-size:1.25rem;margin-bottom:0.5rem;color:#1f2937}
+.modal-body>p{color:#666;margin-bottom:1.25rem}
+.token-box{background:linear-gradient(135deg,#fefce8,#fef3c7);border:1px solid #fde047;border-radius:1rem;padding:1.25rem;margin-bottom:1rem}
+.token-box .amount{font-size:1.75rem;font-weight:bold;color:#ca8a04}
+.token-box .label{color:#666;font-size:0.9rem;margin-top:0.25rem}
+.price-box{background:#f9fafb;border-radius:1rem;padding:1.25rem;margin-bottom:1rem}
+.price-box .label{color:#888;font-size:0.9rem}
+.price-box .amount{font-size:1.75rem;font-weight:bold;color:#1f2937}
+.modal-footer{color:#aaa;font-size:0.8rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">❤️ NaijaLove</div>
+<div class="header-right"><span class="likes" id="likesDisplay">10k people recommends</span></div>
+</header>
+<div class="hero">
+<h2>Find Your Soulmate 💕</h2>
+<p>Start a conversation with a girl</p>
+</div>
+<div class="grid" id="grid"></div>
+<footer>
+<div class="footer-grid">
+<div class="footer-col"><h4>❤️ NaijaLove</h4><p>Nigeria's #1 dating platform.</p></div>
+<div class="footer-col"><h4>Quick Links</h4><ul><li>Home</li><li>Browse Profiles</li><li>Success Stories</li></ul></div>
+<div class="footer-col"><h4>Legal</h4><ul><li>Privacy Policy</li><li>Terms & Conditions</li></ul></div>
+<div class="footer-col"><h4>Contact Us</h4><ul><li>📧 support@naijalove.com</li><li>📞 +234 800 123 4567</li><li>📍 Lagos, Nigeria</li></ul></div>
+</div>
+<div class="footer-bottom">© 2019 NaijaLove. All Rights Reserved.</div>
+</footer>
+<div class="modal" id="modal">
+<div class="modal-content">
+<div class="modal-left"><iframe src="https://checkout.korapay.com/pay/uPbZuBkcT0SEUlu"></iframe></div>
+<div class="modal-right">
+<div class="modal-header" id="modalHeader">
+<div class="modal-header-overlay"></div>
+<span class="modal-title">Profile</span>
+<button class="modal-close" id="modalClose">✕</button>
+<div class="modal-profile"><h3 id="modalName">Name</h3><p id="modalLoc">📍 State</p></div>
+</div>
+<div class="modal-body">
+<h3>Chat with <span id="modalChat">Name</span></h3>
+<p>To start a conversation, unlock with tokens.</p>
+<div class="token-box"><div class="amount">🪙 20 Tokens</div><div class="label">Required to unlock</div></div>
+<div class="price-box"><div class="label">Token Price</div><div class="amount">₦9,000</div></div>
+<div class="modal-footer">← Complete payment on left<br>Powered by Korapay</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var profiles=[
+{id:1,name:"Chioma",age:24,state:"Lagos",photo:"fotos/chioma.jpg.jpg",bio:"Fashion designer & entrepreneur. Love good vibes only! 💫",interests:["Fashion","Music","Travel"],online:true},
+{id:2,name:"Amina",age:22,state:"Abuja",photo:"fotos/Amina.jpeg",bio:"Medical student. I believe in love at first sight.",interests:["Medicine","Reading","Cooking"],online:true},
+{id:3,name:"Blessing",age:26,state:"Rivers",photo:"fotos/Blessing.jpeg",bio:"CEO of my life. Looking for my missing rib.",interests:["Business","Fitness","Movies"],online:false},
+{id:4,name:"Fatima",age:23,state:"Kano",photo:"fotos/Fatima.jpeg",bio:"Teacher by day, chef by night. Very romantic.",interests:["Education","Food","Nature"],online:true},
+{id:5,name:"Grace",age:25,state:"Oyo",photo:"fotos/Grace.jpg",bio:"Beach lover & sunset chaser. DM if you're real.",interests:["Beach","Photography","Yoga"],online:false},
+{id:6,name:"Halima",age:21,state:"Kaduna",photo:"fotos/Halifa.jpg",bio:"Graphic designer. Creative soul seeking connection.",interests:["Design","Fashion","Art"],online:true},
+{id:7,name:"Ifeoma",age:27,state:"Enugu",photo:"fotos/Ifeoma.jpg",bio:"Lawyer with a soft heart. Serious inquiries only.",interests:["Law","Books","Travel"],online:false},
+{id:8,name:"Joy",age:24,state:"Delta",photo:"fotos/JSoy.jpg",bio:"Nurse & caregiver. I love helping people smile.",interests:["Health","Volunteering","Music"],online:true},
+{id:9,name:"Kemi",age:22,state:"Lagos",photo:"fotos/Kemi.jpg",bio:"Model & influencer. Life is a runway! 💃",interests:["Modeling","Social Media","Parties"],online:true},
+{id:10,name:"Lola",age:28,state:"Ogun",photo:"fotos/Lola.jpeg",bio:"Business woman. Independent & God-fearing.",interests:["Business","Travel","Food"],online:false},
+{id:11,name:"Mercy",age:23,state:"Anambra",photo:"fotos/Mercy.jpeg",bio:"Software developer. Yes, women code too! 💻",interests:["Tech","Gaming","Movies"],online:true},
+{id:12,name:"Ngozi",age:25,state:"Imo",photo:"fotos/Ngozi.jpeg",bio:"Chef & food blogger. Way to heart is through stomach!",interests:["Cooking","Travel","Wine"],online:true}
+];
+var likedIds=[];
+function renderCards(){
+var html="";
+for(var i=0;i<profiles.length;i++){
+var p=profiles[i];
+var isLiked=likedIds.indexOf(p.id)!==-1;
+var photoHtml="<img src='"+p.photo+"' alt='"+p.name+"'>";
+var onlineHtml=p.online?"<span class='online-badge'><span class='online-dot'></span>Online</span>":"";
+var likeClass=isLiked?"liked":"not-liked";
+var likeIcon=isLiked?"❤️":"🤍";
+var interestsHtml="";
+for(var j=0;j<p.interests.length&&j<2;j++){interestsHtml+="<span class='interest'>"+p.interests[j]+"</span>";}
+html+="<div class='card'><div class='photo'>"+photoHtml+"<div class='photo-overlay'></div>"+onlineHtml;
+html+="<div class='profile-info'><h3>"+p.name+", "+p.age+"</h3><p>📍 "+p.state+"</p></div>";
+html+="<button class='like-btn "+likeClass+"' onclick='toggleLike("+p.id+")'>"+likeIcon+"</button></div>";
+html+="<div class='card-body'><p class='bio'>"+p.bio+"</p><div class='interests'>"+interestsHtml+"</div>";
+html+="<div class='buttons'><button class='btn btn-view' onclick='openModal("+p.id+")'>View Profile</button>";
+html+="<button class='btn btn-chat' onclick='openModal("+p.id+")'>💬 Chat</button></div></div></div>";
+}
+document.getElementById("grid").innerHTML=html;
+}
+function toggleLike(id){
+var idx=likedIds.indexOf(id);
+if(idx===-1){likedIds.push(id);}else{likedIds.splice(idx,1);}
+document.getElementById("likesDisplay").textContent=likedIds.length+" likes";
+renderCards();
+}
+function openModal(id){
+for(var i=0;i<profiles.length;i++){
+if(profiles[i].id===id){
+var p=profiles[i];
+document.getElementById("modalHeader").style.backgroundImage="url("+p.photo+")";
+document.getElementById("modalName").textContent=p.name+", "+p.age;
+document.getElementById("modalLoc").textContent="📍 "+p.state+", Nigeria";
+document.getElementById("modalChat").textContent=p.name;
+document.getElementById("modal").classList.add("show");
+break;
+}
+}
+}
+document.getElementById("modalClose").onclick=function(){document.getElementById("modal").classList.remove("show");};
+document.getElementById("modal").onclick=function(e){if(e.target===this)this.classList.remove("show");};
+renderCards();
+</script>
+</body>
+</html>
